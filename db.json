@@ -1,0 +1,19 @@
+{
+  "catalog": [
+    {
+      "name": "Bowler Bag",
+      "designer": "veronica",
+      "id": "1"
+    },
+    {
+      "name": "Crossbody",
+      "designer": "Lindsey",
+      "id": "2"
+    },
+    {
+      "name": "Bowler Bag",
+      "designer": "Vero Cattivera",
+      "id": "3"
+    }
+  ]
+}
